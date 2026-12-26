@@ -1,8 +1,9 @@
+[![make.fun](https://make.fun/badge/u-bryanphan-one-line-post-mortem-why-prod-went-down-18899ec1.svg)](https://make.fun/bounty/u-bryanphan-one-line-post-mortem-why-prod-went-down-18899ec1)
+[![rank](https://make.fun/badge/u-bryanphan-one-line-post-mortem-why-prod-went-down-18899ec1/lih186452-droid/makefun-prod-redis-amex/rank.svg)](https://make.fun/bounty/u-bryanphan-one-line-post-mortem-why-prod-went-down-18899ec1/leaderboard)
+[![reward](https://make.fun/badge/u-bryanphan-one-line-post-mortem-why-prod-went-down-18899ec1/lih186452-droid/makefun-prod-redis-amex/reward.svg)](https://make.fun/bounty/u-bryanphan-one-line-post-mortem-why-prod-went-down-18899ec1)
 # Production Post-Mortem
 
 Prod went down because login depended on a free Redis tier billed to the CTO's expired Amex.
-
-[![rank](https://make.fun/badge/u-bryanphan-one-line-post-mortem-why-prod-went-down-18899ec1/liabcz2006-cmyk/makefun-prod/rank.svg)](https://make.fun/bounty/u-bryanphan-one-line-post-mortem-why-prod-went-down-18899ec1)
 
 ## Run
 
