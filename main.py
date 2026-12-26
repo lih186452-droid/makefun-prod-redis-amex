@@ -1,6 +1,6 @@
 from pathlib import Path
 
-ENTRY_LINE = "Prod went down because login depended on a free Redis tier billed to the CTO's expired Amex."
+ENTRY_LINE = "Our disaster recovery plan worked, in the region we had deleted to save $40 a month."
 
 
 def write_entry() -> Path:

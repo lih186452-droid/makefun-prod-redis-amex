@@ -1,8 +1,8 @@
 from main import ENTRY_LINE, write_entry
 
-EXPECTED_LINE = "Prod went down because login depended on a free Redis tier billed to the CTO's expired Amex."
-EXPECTED_CHARACTER_COUNT = 92
-EXPECTED_WORD_COUNT = 17
+EXPECTED_LINE = "Our disaster recovery plan worked, in the region we had deleted to save $40 a month."
+EXPECTED_CHARACTER_COUNT = 84
+EXPECTED_WORD_COUNT = 16
 
 
 def test_entry() -> None:

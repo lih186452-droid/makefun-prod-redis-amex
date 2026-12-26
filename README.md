@@ -3,7 +3,7 @@
 [![reward](https://make.fun/badge/u-bryanphan-one-line-post-mortem-why-prod-went-down-18899ec1/lih186452-droid/makefun-prod-redis-amex/reward.svg)](https://make.fun/bounty/u-bryanphan-one-line-post-mortem-why-prod-went-down-18899ec1)
 # Production Post-Mortem
 
-Prod went down because login depended on a free Redis tier billed to the CTO's expired Amex.
+Our disaster recovery plan worked, in the region we had deleted to save $40 a month.
 
 ## Run
 
