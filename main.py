@@ -4,7 +4,11 @@ ENTRY_LINE = "Prod went down because login depended on a free Redis tier billed 
 
 
 def write_entry() -> Path:
-    """Write the required post-mortem line, with a local fallback."""
+    """Write the required line, trying the shared output path before a local fallback.
+
+    Return the path that was written, and chain the final filesystem error if
+    neither destination can be created or written.
+    """
     destinations = (Path("/output/entry.txt"), Path("output/entry.txt"))
     last_error = None
 
